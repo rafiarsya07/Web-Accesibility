@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n-key="pageTitle">National Association of Special Education (NASE)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-900 text-gray-300">
+
+    <header id="main-header" class="bg-blue-900 shadow-lg sticky top-0 z-50 transition-colors duration-500">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+
+                <div class="nase-logo"><img src="images/images.png" alt="NASE logo: stylized white figures representing people with special needs on a deep red background, symbolizing unity and advocacy for inclusive education in Malaysia"></div>
+                <div>
+                    <h1 id="main-title" class="text-xl font-bold leading-tight" data-i18n-key="headerTitle">Persatuan Pendidikan Khas Kebangsaan</h1>
+                    <p id="sub-title" class="text-sm" data-i18n-key="headerSubtitle">National Association of Special Education, Malaysia</p>
+                </div>
+            </div>
+
+            <div class="flex items-center space-x-4 text-white text-lg">
+                <button 
+                    id="coloring-toggle" 
+                    class="p-2 w-10 h-10 rounded-full font-extrabold text-xl shadow-lg transition duration-300 transform hover:scale-105 bg-transparent border-2 focus:outline-none focus:ring-4 focus:ring-opacity-50 text-sky-400 border-sky-400" 
+                    aria-label="Toggle Theme Coloring">
+                    A
+                </button>
+                
+                <button id="lang-indicator" class="text-sm font-semibold p-2 rounded-md transition duration-150 text-gray-300 hover:bg-gray-700" aria-label="Switch Language to English/Malay/Indonesian/Mandarin">
+                    EN
+                </button>
+                
+                <div class="flex space-x-1">
+                    <button id="font-increase" class="text-sm px-2 py-1 rounded-md transition duration-150 font-bold text-gray-300 hover:bg-gray-700" aria-label="Increase Font Size">A+</button>
+                    <button id="font-decrease" class="text-sm px-2 py-1 rounded-md transition duration-150 font-bold text-gray-300 hover:bg-gray-700" aria-label="Decrease Font Size">A-</button>
+                    <button id="font-reset" class="text-sm px-2 py-1 rounded-md transition duration-150 font-bold text-gray-300 hover:bg-gray-700" aria-label="Reset Font Size">A</button>
+                </div>
+                
+                <button id="global-tts-button" class="p-2 rounded-full transition duration-150 text-gray-300 hover:bg-gray-700" aria-label="Read Page Aloud">🔊</button>
+            </div>
+        </div>
+    </header>
+
+    <nav id="main-nav-bar" class="bg-blue-800 shadow-md transition-colors duration-500">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap md:flex-nowrap">
+                <div id="main-nav" class="flex space-x-6 py-2 text-white text-sm font-semibold">
+                    <a href="#home" data-page="home" class="nav-link nav-item px-3 py-2 rounded transition duration-150 flex items-center hover:bg-blue-700 text-gray-300" data-i18n-key="navHome">Home</a>
+                    
+                    <div class="group relative">
+                        <a href="#about-us" data-page="about-us" class="nav-link nav-item px-3 py-2 rounded transition duration-150 inline-flex items-center hover:bg-blue-700 text-gray-300" data-i18n-key="navAboutUs">
+                            About Us
+                            <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"></path></svg>
+                        </a>
+                        <div id="about-us-dropdown" class="absolute left-0 mt-2 w-48 bg-white/90 text-gray-800 rounded-md shadow-lg hidden group-hover:block z-20 backdrop-blur-sm">
+                            <a href="#about-us/vision" data-page="about-us" data-sub-section="vision" class="nav-link sub-nav-item block px-4 py-2 hover:bg-gray-200 text-sm" data-i18n-key="navVision">Vision</a>
+                            <a href="#about-us/mission" data-page="about-us" data-sub-section="mission" class="nav-link sub-nav-item block px-4 py-2 hover:bg-gray-200 text-sm" data-i18n-key="navMission">Mission</a>
+                            <a href="#about-us/objectives" data-page="about-us" data-sub-section="objectives" class="nav-link sub-nav-item block px-4 py-2 hover:bg-gray-200 text-sm" data-i18n-key="navObjectives">Objectives</a>
+                            <a href="#about-us/bureau" data-page="about-us" data-sub-section="bureau" class="nav-link sub-nav-item block px-4 py-2 hover:bg-gray-200 text-sm" data-i18n-key="navBureau">Bureau</a>
+                        </div>
+                    </div>
+                    
+                    <a href="#our-team" data-page="our-team" class="nav-link nav-item px-3 py-2 rounded transition duration-150 flex items-center hover:bg-blue-700 text-gray-300" data-i18n-key="navOurTeam">Our Team</a>
+                    <a href="#membership" data-page="membership" class="nav-link nav-item px-3 py-2 rounded transition duration-150 flex items-center hover:bg-blue-700 text-gray-300" data-i18n-key="navMembership">Membership</a>
+                    <a href="#journal" data-page="journal" class="nav-link nav-item px-3 py-2 rounded transition duration-150 flex items-center hover:bg-blue-700 text-gray-300" data-i18n-key="navJournal">Journal</a>
+                    <a href="#contact-us" data-page="contact-us" class="nav-link nav-item px-3 py-2 rounded transition duration-150 flex items-center hover:bg-blue-700 text-gray-300" data-i18n-key="navContactUs">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+
+            <aside id="sidebar-nav" class="lg:col-span-1">
+                <div id="sidebar-card" class="bg-gray-800 p-4 rounded-xl shadow-lg content-card sticky top-24 transition-colors duration-500">
+                    <h3 id="sidebar-title" class="text-lg font-bold mb-2 text-sky-400 transition-colors duration-500" data-i18n-key="sidebarTitle">Site Navigation</h3>
+                    <ul id="sidebar-list" class="space-y-1 text-sm text-gray-300">
+                        <li class="font-medium" data-i18n-key="loadingMenu">Loading menu...</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <section id="dynamic-content-area" class="lg:col-span-3 space-y-8">
+                
+                <div data-page-content="home" class="page-content">
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                        <div class="md:col-span-2 space-y-6">
+                            <div class="relative bg-gray-800 rounded-xl shadow-lg overflow-hidden content-card transition-colors duration-500">
+                                <div id="image-slider" class="relative w-full h-80 sm:h-96">
+                                    <div class="slider-img active" data-title="Children Engrossed in Their Drawing">
+                                        <img src="images/drawing.jpg" onerror="this.onerror=null;this.src='https://placehold.co/1200x400/3b82f6/ffffff?text=Children+Drawing+Activity';" alt="Children Engrossed in Drawing" class="w-full h-full object-cover">
+                                        <div class="absolute inset-x-0 bottom-0 bg-black bg-opacity-50 p-4 text-white">
+                                            <h2 class="text-2xl font-bold" data-i18n-key="slide1Title">Children Engrossed in Their Drawing</h2>
+                                            <p class="text-sm" data-i18n-key="slide1Desc">Children with special needs attending the Special Needs Art n Craft Day</p>
+                                        </div>
+                                    </div>
+                                    <div class="slider-img" data-title="Annual General Meeting">
+                                        <img src="images/meeting.jpg" onerror="this.onerror=null;this.src='https://placehold.co/1200x400/10b981/ffffff?text=AGM+Meeting+Members';" alt="Members Attending Annual General Meeting" class="w-full h-full object-cover">
+                                        <div class="absolute inset-x-0 bottom-0 bg-black bg-opacity-50 p-4 text-white">
+                                            <h2 class="text-2xl font-bold" data-i18n-key="slide2Title">Members Attending Annual General Meeting</h2>
+                                            <p class="text-sm" data-i18n-key="slide2Desc">Active participation from our dedicated members</p>
+                                        </div>
+                                    </div>
+                                    <div class="slider-img" data-title="Knowledge Sharing Session">
+                                        <img src="images/sharing.jpg" onerror="this.onerror=null;this.src='https://placehold.co/1200x400/ef4444/ffffff?text=Knowledge+Sharing+Session';" alt="Sharing Knowledge & Experiences" class="w-full h-full object-cover">
+                                        <div class="absolute inset-x-0 bottom-0 bg-black bg-opacity-50 p-4 text-white">
+                                            <h2 class="text-2xl font-bold" data-i18n-key="slide3Title">Sharing Knowledge & Experiences</h2>
+                                            <p class="text-sm" data-i18n-key="slide3Desc">The speaker was attending to a question from the participant</p>
+                                        </div>
+                                    </div>
+
+                                    <button id="prev-slide" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-3 rounded-full hover:bg-opacity-75 transition" aria-label="Previous Slide">
+                                        &#8249;
+                                    </button>
+                                    <button id="next-slide" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-3 rounded-full hover:bg-opacity-75 transition" aria-label="Next Slide">
+                                        &#8250;
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div id="president-message-card" class="bg-gray-800 p-6 rounded-xl shadow-lg content-card transition-colors duration-500">
+                                <h2 id="president-title" class="text-2xl font-bold mb-4 border-b pb-2 text-sky-400 transition-colors duration-500" data-i18n-key="presidentMessageTitle">President's Message</h2>
+                                <div class="flex flex-col sm:flex-row gap-6">
+                                    <div class="shrink-0">
+                                        <img src="images/president_photo.jpg">
+                                        <div class="w-32 h-32 mx-auto sm:mx-0 flex items-center justify-center text-gray-500 " data-i18n-key="">
+                                            
+                                        </div>
+                                    </div>
+                                    <div id="president-message-content" class="text-base space-y-4 text-gray-300">
+                                        <p data-i18n-key="presidentGreeting">Greetings and best regards to everyone.</p>
+                                        <p data-i18n-key="presidentPara1">As an introduction, concerned educators, parents, and individuals decided to form an association for promoting the welfare and education of individuals with special needs in Malaysia, and hence we together launched such an association and had it registered as the Persatuan Pendidikan Khas Kebangsaan (National Association of Special Education Malaysia) on December 24, 2009.</p>
+                                        <p data-i18n-key="presidentPara2">We firmly believe equal access to every opportunity for all, including individuals with special needs. There is much to be done and, therefore, we continuously seek partnerships and collaborations with government and private agencies to help us leverage the constraints and challenges that lie ahead in the area of special needs.</p>
+                                        <p data-i18n-key="presidentPara3">Last, but not the least, I would like to welcome all parties, including our new members, to participate in the activities of our association.</p>
+
+                                        <div class="pt-4 border-t mt-4 border-gray-700">
+                                            <p class="font-semibold text-lg text-gray-200">Professor Datuk Dr. Sufean Hussin</p>
+                                            <p class="text-sm" data-i18n-key="presidentRole">President</p>
+                                            <p id="president-email" class="text-sm text-sky-400">Email: <a href="mailto:drsufean.ucf@fairview.edu.my" class="hover:underline">drsufean.ucf@fairview.edu.my</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="md:col-span-1 space-y-6">
+                            <div id="announcements-card" class="bg-gray-800 p-6 rounded-xl shadow-lg content-card transition-colors duration-500">
+                                <h2 id="announcements-title" class="text-2xl font-bold mb-4 border-b pb-2 text-sky-400 transition-colors duration-500" data-i18n-key="announcementsTitle">Announcements</h2>
+                                <ul class="space-y-3 text-gray-300">
+                                    <li class="font-medium"><a href="#" class="hover:text-sky-400 transition" data-i18n-key="announcement1">16th Annual General Meeting - 22 Feb 2025</a></li>
+                                    <li class="font-medium"><a href="#" class="hover:text-sky-400 transition" data-i18n-key="announcement2">Call for Manuscript 2025</a></li>
+                                </ul>
+                            </div>
+
+                            <div id="journal-card" class="bg-gray-800 p-6 rounded-xl shadow-lg content-card transition-colors duration-500">
+                                
+                                <h2 id="journal-header" class="text-2xl font-bold mb-4 border-b pb-2 text-sky-400 transition-colors duration-500" data-i18n-key="journalTitle">Journal of Special Needs Education</h2>
+                                <div class="flex items-center space-x-4 mb-4 text-gray-300">
+                                    <img src="images/journal.jpg" class="w-30 h-40 flex item-center justify-center">
+                                    <div class=" flex items-center justify-center" data-i18n-key="journalcover">
+                                        
+                                    </div>
+                                    <p data-i18n-key="journalAccessText">Access our latest research publications</p>
+                                </div>
+                                <a href="#journal" data-page="journal" class="nav-link-btn block w-full bg-blue-600 text-white text-center py-2 rounded-lg font-semibold transition shadow-md " data-i18n-key="journalAccessButton">
+                                    Access Journal
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-page-content="about-us" class="page-content hidden">
+                    <div id="about-us-card" class="bg-gray-800 p-8 rounded-xl shadow-lg content-card transition-colors duration-500">
+                        <h1 id="about-us-main-title" class="text-3xl font-extrabold text-sky-400 mb-6 border-b pb-2 transition-colors duration-500" data-i18n-key="aboutUsMainTitle">About Us: Promoting Inclusive Education</h1>
+
+                        <div id="vision" class="mb-8 p-4 rounded-lg bg-gray-700/50 border-l-4 border-sky-400">
+                            <h2 class="text-2xl font-bold text-sky-300 mb-2" data-i18n-key="visionTitle">Vision</h2>
+                            <p class="text-base text-gray-300" data-i18n-key="visionText">To be the leading national voice in advocating for the rights, dignity, and inclusive education of all individuals with special needs in Malaysia, ensuring they achieve their fullest potential and active participation in society.</p>
+                        </div>
+
+                        <div id="mission" class="mb-8 p-4 rounded-lg bg-gray-700/50 border-l-4 border-sky-400">
+                            <h2 class="text-2xl font-bold text-sky-300 mb-2" data-i18n-key="missionTitle">Mission</h2>
+                            <ul class="list-disc list-inside space-y-2 pl-4 text-base text-gray-300">
+                                <li data-i18n-key="mission1"><span class="font-bold">Advocacy:</span> Championing policies that enhance the quality and accessibility of special education services.</li>
+                                <li data-i18n-key="mission2"><span class="font-bold">Professional Development:</span> Providing continuous training and resources for special education educators and practitioners.</li>
+                                <li data-i18n-key="mission3"><span class="font-bold">Community Building:</span> Fostering strong partnerships between families, government bodies, and NGOs.</li>
+                                <li data-i18n-key="mission4"><span class="font-bold">Research:</span> Supporting and disseminating research that informs evidence-based practices in special education.</li>
+                            </ul>
+                        </div>
+
+                        <div id="objectives" class="mb-8">
+                            <h2 class="text-2xl font-bold text-sky-400 mb-4" data-i18n-key="objectivesTitle">Objectives</h2>
+                            <ol class="list-decimal list-inside space-y-2 pl-4 text-base text-gray-300">
+                                <li data-i18n-key="objective1">To increase public awareness and acceptance of individuals with special needs.</li>
+                                <li data-i18n-key="objective2">To organize and host national conferences, workshops, and seminars on special education trends.</li>
+                                <li data-i18n-key="objective3">To establish a centralized resource hub for educational materials and assistive technology.</li>
+                                <li data-i18n-key="objective4">To provide consultation and support services to parents seeking educational options for their children.</li>
+                            </ol>
+                        </div>
+                        
+                        <div id="bureau" class="mb-8">
+                            <h2 class="text-2xl font-bold text-sky-400 mb-4" data-i18n-key="bureauTitle">Bureau Structure</h2>
+                            <p class="text-base text-gray-300" data-i18n-key="bureauText">The association operates under a dedicated Bureau, comprising specialized committees focused on areas such as Research, Training & Development, Advocacy, and Finance. Each committee drives specific strategic initiatives aligned with our mission.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-page-content="our-team" class="page-content hidden">
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg content-card transition-colors duration-500">
+                        <h1 class="text-3xl font-extrabold text-sky-400 mb-8 border-b pb-2 transition-colors duration-500" data-i18n-key="ourTeamMainTitle">Our Dedicated Team</h1>
+                        <p class="text-gray-300" data-i18n-key="ourTeamText">Detail anggota tim kami akan ditampilkan di sini. Halaman ini berfungsi sebagai konten dummy untuk routing. </p>
+                    </div>
+                </div>
+
+                <div data-page-content="membership" class="page-content hidden">
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg content-card transition-colors duration-500">
+                        <h1 class="text-3xl font-extrabold text-sky-400 mb-6 border-b pb-2 transition-colors duration-500" data-i18n-key="membershipMainTitle">Join NASE: Become a Member</h1>
+                        <p class="text-gray-300" data-i18n-key="membershipText">Informasi dan manfaat keanggotaan ada di sini. Halaman ini berfungsi sebagai konten dummy untuk routing.</p>
+                        <button class="nav-link-btn mt-4 block w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition shadow-md" data-i18n-key="membershipButton">Apply for Membership Now</button>
+                    </div>
+                </div>
+
+                <div data-page-content="journal" class="page-content hidden">
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg content-card transition-colors duration-500">
+                        <h1 class="text-3xl font-extrabold text-sky-400 mb-6 border-b pb-2 transition-colors duration-500" data-i18n-key="journalMainTitle">Journal of Special Needs Education (JSNE)</h1>
+                        <p class="text-gray-300" data-i18n-key="journalMainText">Detail tentang jurnal dan publikasi kami. Halaman ini berfungsi sebagai konten dummy untuk routing. </p>
+                    </div>
+                </div>
+
+                <div data-page-content="contact-us" class="page-content hidden">
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg content-card transition-colors duration-500">
+                        <h1 class="text-3xl font-extrabold text-sky-400 mb-6 border-b pb-2 transition-colors duration-500" data-i18n-key="contactUsMainTitle">Contact Us</h1>
+                        <p class="text-gray-300" data-i18n-key="contactUsText">Informasi kontak dan formulir pertanyaan. Halaman ini berfungsi sebagai konten dummy untuk routing.</p>
+                    </div>
+                </div>
+
+
+            </section>
+        </div>
+    </main>
+    
+    <audio id="tts-audio" style="display: none;"></audio>
+
+
+    <footer id="main-footer" class="mt-12 py-6 bg-blue-900 transition-colors duration-500">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start mb-6 space-y-4 md:space-y-0">
+                <div class="text-left md:w-1/3 space-y-2">
+                    <h4 class="font-bold text-gray-200 text-lg mb-2" data-i18n-key="footerContactTitle">Contact Information</h4>
+                    <p class="text-sm">Universiti Kebangsaan Malaysia, 43600 UKM Bangi, Selangor Darul Ehsan</p>
+                    <p class="text-sm">Phone: +603-8921 6888</p>
+                    <p class="text-sm">Email: <a href="mailto:info@nase.org.my" class="hover:underline text-sky-400">info@nase.org.my</a></p>
+                </div>
+
+                <div class="text-left md:w-1/3 space-y-2">
+                    <h4 class="font-bold text-gray-200 text-lg mb-2" data-i18n-key="footerQuickLinksTitle">Quick Links</h4>
+                    <ul class="text-sm space-y-1">
+                        <li><a href="#journal" data-page="journal" class="nav-link hover:text-sky-400 transition" data-i18n-key="navJournal">Journal</a></li>
+                        <li><a href="#membership" data-page="membership" class="nav-link hover:text-sky-400 transition" data-i18n-key="navMembership">Membership</a></li>
+                        <li><a href="#contact-us" data-page="contact-us" class="nav-link hover:text-sky-400 transition" data-i18n-key="navContactUs">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:w-1/3 text-center md:text-right space-y-4">
+                    <h4 class="font-bold text-gray-200 text-lg" data-i18n-key="footerFollowUs">Follow Us</h4>
+                    <div class="flex justify-center md:justify-end space-x-6 text-2xl text-gray-300">
+                        <a href="https://facebook.com" target="_blank" class="hover:text-sky-400 transition" aria-label="Facebook">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-2.5v-1.5c0-.882.493-1.35 1.393-1.35h1.107v-2.5c-.201-.027-.86-.068-1.554-.068-1.928 0-3.054 1.139-3.054 3.018v1.405h-2.5v2.5h2.5v7.5h3v-7.5h2.5l.5-2.5h-3v-1.4c0-.75.277-.962.885-.962h2.115v-2.5z"/></svg>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="hover:text-sky-400 transition" aria-label="Twitter">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.795-1.574 2.163-2.72-.951.564-2.005.974-3.127 1.195-.89-.955-2.172-1.552-3.594-1.552-2.71 0-4.912 2.203-4.912 4.913 0 .385.044.755.132 1.107-4.085-.205-7.728-2.152-10.163-5.111-.424.722-.668 1.563-.668 2.454 0 1.706.868 3.21 2.188 4.098-.809-.026-1.571-.248-2.233-.615 0 2.385 1.696 4.372 3.946 4.827-.41.111-.843.167-1.284.167-.31 0-.61-.031-.904-.086.634 1.957 2.463 3.385 4.63 3.426-1.68 1.319-3.722 2.106-5.992 2.106-.391 0-.776-.023-1.155-.067 2.179 1.397 4.768 2.21 7.558 2.21 9.06 0 14.02-7.502 14.02-14.019 0-.214-.005-.426-.013-.637.962-.695 1.797-1.562 2.457-2.545z"/></svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="hover:text-sky-400 transition" aria-label="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.581 4.974 4.786.07 1.254.082 1.634.082 4.849 0 3.204-.012 3.584-.082 4.85-2.204 3.252-1.581 4.771-4.786 4.974-1.254.07-1.634.082-4.849.082-3.204 0-3.584-.012-4.85-.082-3.252-.148-4.771-1.581-4.974-4.786-.07-1.254-.082-1.634-.082-4.849 0-3.204.012-3.584.082-4.85 2.204-3.252 1.581-4.771 4.786-4.974 1.254-.07 1.634-.082 4.849-.082zM12 0c-3.259 0-3.668.014-4.949.072-4.358.212-6.541 2.449-6.732 6.732-.058 1.281-.073 1.691-.073 4.949 0 3.259.014 3.668.072 4.949.212 4.358 2.449 6.541 6.732 6.732 1.281.058 1.691.073 4.949.073 3.259 0 3.668-.014 4.949-.072 4.354-.212 6.541-2.449 6.732-6.732.058-1.281.073-1.691.073-4.949 0-3.259-.014-3.668-.072-4.949-.212-4.358-2.449-6.541-6.732-6.732-1.281-.058-1.691-.073-4.949-.073z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 pt-4 mt-4">
+                <p class="text-sm mb-1" data-i18n-key="footerCopyright">Copyright © 2021 National Association of Special Education-Malaysia. Persatuan Pendidikan Khas Kebangsaan</p>
+                <p class="text-xs" data-i18n-key="footerRights">All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+        <script src="js/app.js"></script>
+</body>
+</html>

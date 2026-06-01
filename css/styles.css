@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* CSS variables for font size control */
+:root {
+    --base-font-size: 1rem; 
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    transition: background-color 0.5s, color 0.5s;
+    font-size: var(--base-font-size); 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1; /* Expand content area */
+}
+
+/* Scale content text based on CSS variable */
+.page-content p, .page-content li, .page-content a, 
+.content-card p, .content-card li, .content-card a, table td, table th {
+    font-size: calc(var(--base-font-size) * 1);
+}
+.page-content h1, .page-content h2 {
+    font-size: calc(var(--base-font-size) * 1.8); /* Scale headings */
+}
+
+.nase-logo {
+    width: 50px;
+    height: 66px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #374151;
+    color: white;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1;
+    padding: 0.25rem;
+    text-align: center;
+    border: 2px solid white;
+    flex-shrink: 0; /* Prevent squishing */
+}
+
+/* Default nav link style */
+.nav-link {
+    border-bottom: 2px solid transparent; /* Prepare for hover effect */
+}
+
+/* --- TTS HIGHLIGHTING STYLES --- */
+.tts-active-block {
+    background-color: rgba(255, 235, 59, 0.25) !important; 
+    border-radius: 8px;
+    box-shadow: 0 0 0 4px rgba(255, 235, 59, 0.3); 
+    transition: background-color 0.3s ease;
+}
+
+::selection {
+    background-color: #facc15; 
+    color: #000;
+    text-shadow: none;
+}
+
+#about-us-dropdown {
+     border: 1px solid currentColor;
+}
+
+#main-title {
+    color: #FFFF00 !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+#sub-title {
+    color: #B2EBF2 !important;
+}
+
+/* Table styling specific for Our Team to handle long emails */
+.email-link {
+    word-break: break-all;
+}
+
+/* Mobile specific styles */
+@media (max-width: 768px) {
+    .mobile-hidden { display: none; }
+    /* Mobile Dropdown fix */
+    #about-us-dropdown {
+        position: relative;
+        width: 100%;
+        margin-top: 0;
+        padding-left: 20px;
+        border: none;
+        background-color: rgba(0,0,0,0.2);
+    }
+}
